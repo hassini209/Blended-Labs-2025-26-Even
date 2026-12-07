@@ -2,9 +2,9 @@
 
 ## Author
 
-* **Name**: ________________________________
-* **Register Number**: _____________________
-* **Date of Submission**: __________________
+* **Name**: ______________HASSINI K__________________
+* **Register Number**: ___212225040122__________________
+* **Date of Submission**: ____12:11:2026______________
 
 ---
 
@@ -105,7 +105,8 @@ Create a simple HTML page and verify that it can be accessed from a web browser 
 
 ### Screenshot 2: EC2 Instance Running
 
-(Insert Screenshot Here)
+<img width="1660" height="948" alt="image" src="https://github.com/user-attachments/assets/0e2afbab-abb1-4e19-8dec-ad77c6eca41d" />
+
 
 ---
 
